@@ -1,6 +1,4 @@
-Easy fix to allow SARA to connect to internet through wifi and use his ethernet network at the same time :+1:  
-`route del default gw eth.router.ip.address`  
-`route del default gw 192.168.1.254`  
+ 
 
 > #### SARA laptop IP : 192.168.1.250  
 > #### SARA-UI IP : 192.168.1.200  
@@ -17,6 +15,10 @@ Easy fix to allow SARA to connect to internet through wifi and use his ethernet 
 
 ***
 ## SARA computer
+
+### /etc/rc.local  
+##### Delete routeur gateway to let internet from wifi 
+`route del default gw 192.168.1.254` 
 
 ### ~/.bashrc file 
 `export ROS_MASTER_URI=http://127.0.0.1:11311`  
