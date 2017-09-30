@@ -1,8 +1,10 @@
+Easy fix to allow SARA to connect to internet through wifi and use his ethernet network at the same time :+1:  
+`route del default gw eth.router.ip.address`  
+`route del default gw 192.168.1.254`  
 
 > #### SARA laptop IP : 192.168.1.250  
 > #### SARA-UI IP : 192.168.1.200  
 > #### SARA Routeur IP : 192.168.1.254  
-
 
 ## Remote computer
 
