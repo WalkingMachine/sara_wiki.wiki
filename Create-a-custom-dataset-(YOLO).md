@@ -15,7 +15,29 @@
 5. Start BBoxLabelTool, write your class number on top, ex: 002, load, and start labelling
 6. Convert the label file to YOLO format using the [convert.py](https://github.com/Guanghan/darknet/blob/master/scripts/convert.py) file, the file need to be in the class folder. A [**fix**](https://github.com/Guanghan/darknet/pull/4/files) need to be applied to the convert file.
 7. Be sure the first number of your bounding box is the class number. If not, use "sed -i '/^[0-9]/ s/./#/' *.txt" and replace the # by the class number.
+8. Generate the train and test files. Use process.py and change path_data to the good directory. If there's multiple classes, generate for every classes and merge the files.
 
+### Darknet important files :  
+* Create folder backup in darknet folder 
+* cfg/name.data  
+`classes= 1  ` number of classes  
+`train  = train.txt   `   
+`valid  = test.txt  `    
+`names = CLASS.names `     
+`backup = backup/  `    
+* cfg/name.names  
+`CLASS_1_NAME`  
+`CLASS_2_NAME`  
+* cfg/yolo-name.cfg  
+Copy  yolo-voc.cfg file, change line 244 classes=1 or the number of classes you have. Change line 237 filters=1 for the number equal to (classes + 5)*5, ex : 2 classes = (2+5)*5 = 35  
+* convolutional weights : [darknet19_448.conv.23](https://pjreddie.com/media/files/darknet19_448.conv.23)
 
+### Darknet
+#### Train  
+* `./darknet detector train cfg/name.data cfg/yolo-name.cfg darknet19_448.conv.23`  
+#### Retrain from saved weights
+* `./darknet detector train cfg/name.data cfg/yolo-name.cfg yolo-name_600.weights`  
+#### Results  
+* `./darknet detector test cfg/name.data cfg/yolo-name.cfg yolo-name1000.weights data/testimage.jpg`  
 
 **Note** : ImageNet labels to YOLO : https://github.com/Guanghan/darknet/pull/1/commits/32b81c2ac0eefd3ece27f5f31fe06fae51ce2ef0
