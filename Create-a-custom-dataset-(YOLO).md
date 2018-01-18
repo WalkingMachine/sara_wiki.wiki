@@ -9,13 +9,14 @@
 
 ### Steps
 1. Record a video of the object
-2. Upload the video to google drive
-3. ffmpeg -i filename -vf fps=4 name%d.JPEG
-4. Create folder with number according to class (ex : 002) in folder Images, Examples and Labels.
-5. Start BBoxLabelTool, write your class number on top, ex: 002, load, and start labelling
-6. Convert the label file to YOLO format using the [convert.py](https://github.com/Guanghan/darknet/blob/master/scripts/convert.py) file, the file need to be in the class folder. A [**fix**](https://github.com/Guanghan/darknet/pull/4/files) need to be applied to the convert file.
-7. Be sure the first number of your bounding box is the class number. If not, use "sed -i '/^[0-9]/ s/./#/' *.txt" and replace the # by the class number.
-8. Generate the train and test files. Use process.py and change path_data to the good directory. If there's multiple classes, generate for every classes and merge the files.
+2. Upload the video to google drive (LOG-> Object Recognition -> Videos)
+3. ffmpeg -i filename -vf fps=4 name%d.JPEG (will transform the video in a set of pictures)
+4. Upload the pictures to google drive (LOG-> Object Recognition -> Pictures)
+5. Create folder with number according to class (ex : 002) in folder Images, Examples and Labels.
+6. Start BBoxLabelTool, write your class number on top, ex: 002, load, and start labelling
+7. Convert the label file to YOLO format using the [convert.py](https://github.com/Guanghan/darknet/blob/master/scripts/convert.py) file, the file need to be in the class folder. A [**fix**](https://github.com/Guanghan/darknet/pull/4/files) need to be applied to the convert file.
+8. Be sure the first number of your bounding box is the class number. If not, use "sed -i '/^[0-9]/ s/./#/' *.txt" and replace the # by the class number.
+9. Generate the train and test files. Use process.py and change path_data to the good directory. If there's multiple classes, generate for every classes and merge the files.
 
 ### Darknet important files :  
 * Create folder backup in darknet folder 
