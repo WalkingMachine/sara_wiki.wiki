@@ -8,7 +8,7 @@
 * BBoxLabelTool
 
 ### Steps
-1. Record a video of the object
+1. Record a video of the object (recommanded : 640x480)
 2. Upload the video to google drive (LOG-> Object Recognition -> Videos)
 3. ffmpeg -i filename -vf fps=4 name%d.JPEG (will transform the video in a set of pictures)
 4. Upload the pictures to google drive (LOG-> Object Recognition -> Pictures)
