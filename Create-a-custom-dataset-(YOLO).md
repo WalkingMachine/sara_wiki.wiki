@@ -16,7 +16,7 @@
 6. Start BBoxLabelTool, write your class number on top, ex: 002, load, and start labelling
 7. Use the convert to YOLO button to convert the labels in YOLO format. This will applied to the specified folder and create a new folder named #_YOLO.   
 ~~Convert the label file to YOLO format using the [convert.py](https://github.com/Guanghan/darknet/blob/master/scripts/convert.py) file, the file need to be in the class folder. A [**fix**](https://github.com/Guanghan/darknet/pull/4/files) need to be applied to the convert file.~~
-8. Be sure the first number of your bounding box is the class number. If not, use "sed -i '/^[0-9]/ s/./#/' *.txt" and replace the # by the class number.
+8. ~~Be sure the first number of your bounding box is the class number. If not, use "sed -i '/^[0-9]/ s/./#/' *.txt" and replace the # by the class number.~~ *This is now done when you click on "convert to YOLO"
 9. Generate the train and test files. Use process.py and change path_data to the good directory. If there's multiple classes, generate for every classes and merge the files.
 
 ### Darknet important files :  
