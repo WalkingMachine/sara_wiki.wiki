@@ -6,5 +6,6 @@
 
 ## Installation
 * Open terminal
-* sudo apt update
-* sudo apt upgrade
+* `sudo apt update`
+* `sudo apt upgrade`
+* On another computer, download [JetPack](https://developer.nvidia.com/embedded/jetpack)
