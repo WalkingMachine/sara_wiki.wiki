@@ -2,10 +2,10 @@
 
 ### New hostname
 
-* Jetson 1 : jetson1-sara 
-* Jetson 2 : jetson2-sara  
-* Lenovo P50 : lenovo-sara
-* Raspberry PI screen : ui-sara
+* Jetson 1 : sara-jetson1 
+* Jetson 2 : sara-jetson2  
+* Lenovo P50 : sara-lenovo
+* Raspberry PI screen : sara-ui
 
 ***
 
