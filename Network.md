@@ -1,4 +1,13 @@
- 
+## UPDATE 03/03/2018
+
+### New hostname
+
+* Jetson 1 : jetson1-sara 
+* Jetson 2 : jetson2-sara  
+* Lenovo P50 : lenovo-sara
+* Raspberry PI screen : ui-sara
+
+***
 
 > #### SARA laptop IP : 192.168.1.250  
 > #### SARA-UI IP : 192.168.1.200  
