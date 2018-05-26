@@ -1,11 +1,13 @@
 [https://timebutt.github.io/static/how-to-train-yolov2-to-detect-custom-objects/](https://timebutt.github.io/static/how-to-train-yolov2-to-detect-custom-objects/)
 
 ### Requirements
+#### To identify pictures
 * ffmpeg
+* BBoxLabelTool
+#### To train YOLO
 * Darknet
 * CUDNN
 * CUDA
-* BBoxLabelTool
 
 ### Steps
 1. Record a video of the object (recommanded : 640x480)
