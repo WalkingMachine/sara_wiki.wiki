@@ -27,3 +27,5 @@
 #### 5. Test NLU
 * Modify objects and location file. See [this](https://github.com/RoboCupAtHome/GermanOpen2018/tree/master/GPSRCmdGen) for example
 * Test GPSRCmdGen and wm_nlu (Annie-Ahn)
+
+#### 6. RIPS test
