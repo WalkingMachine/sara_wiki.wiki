@@ -12,8 +12,8 @@
 | water           | 10 |  done    |
 | juice           | 11 | done     |
 | mountain dew    | 12 | done     |
-| coke            | 13 |          |
-| pear            | 14 |          |
+| coke            | 13 | done     |
+| pear            | 14 | done     |
 | milk            | 15 |          |
 | apple           | 16 |          |
 | lemon           | 17 |          |
