@@ -23,6 +23,19 @@ Fill the needed informations :
 
 ![](http://imgur.com/BtvwmLQl.png)
 ### Set position
-
+Everything need to be launch from the "Run the database and the map"  
+* rosrun wonderland set_object_position.py
+* in RViz add :  
+    * the fixed frame as /map
+    * add a map, topic /map
+    * marker, topic /visualization_maker_wonderland
+* in the script :  
+![](http://imgur.com/8iSCAHHl.png)  
+    * list the entitys with (4)
+    * set the position(2) or waypoint(3)
+    * set the ID with (1) or use <a> and <d>
+    * in RViz, use ![](http://imgur.com/4vHyOagl.png) to set the object position  
+* You should be able to see the map with the objects:  
+![](http://imgur.com/NTI1QIWl.png)  
 
 ### 
