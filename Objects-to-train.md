@@ -10,8 +10,8 @@
 | cookies         | 2  | done     |
 | pringles        | 5  | done     |
 | water           | 10 |  done    |
-| juice           | 11 |          |
-| mountain dew    | 12 |          |
+| juice           | 11 | done     |
+| mountain dew    | 12 | done     |
 | coke            | 13 |          |
 | pear            | 14 |          |
 | milk            | 15 |          |
