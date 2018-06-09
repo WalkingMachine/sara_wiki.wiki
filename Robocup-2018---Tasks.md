@@ -37,3 +37,18 @@
 #### 9. Help-me-carry
 
 #### 10. Storing Groceries (deprecated)
+
+| Personne     | Task                   | Objects |
+|--------------|------------------------|---------|
+| Jeffrey      | Set objects position   |         |
+| Lucas        | Video object (720p)    |         |
+| Louis-Charle | Add objects wonderland |         |
+| Redouane     | Video object (480p)    |         |
+| Annie-Anh    | Bounding box           |         |
+| Véro         | Bounding box           |         |
+| Fai          | Bounding box           |         |
+| Quentin      | Test model YOLO        |         |
+| Raphael      | Bounding box           |         |
+| Alex         | Bounding box           |         |
+| Philippe     | Mapping, Clean-up      |         |
+
