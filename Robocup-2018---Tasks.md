@@ -29,3 +29,11 @@
 * Test GPSRCmdGen and wm_nlu (Annie-Ahn)
 
 #### 6. RIPS test
+
+#### 7. GPSR test
+
+#### 8. SPR test
+
+#### 9. Help-me-carry
+
+#### 10. Storing Groceries (deprecated)
