@@ -1,6 +1,6 @@
 | object          | id | classify |
 |-----------------|----|----------|
-| shampoo         | 6  |          |
+| shampoo         | 6  |  done    |
 | tooth paste     | 7  |  done    |
 | sponge          | 8  |  done    |
 | soap            | 9  |  done    |
