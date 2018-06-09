@@ -45,3 +45,24 @@ Copy  yolo-voc.cfg file, change line 244 classes=1 or the number of classes you 
 * `./darknet detector test cfg/name.data cfg/yolo-name.cfg yolo-name1000.weights data/testimage.jpg`  
 
 **Note** : ImageNet labels to YOLO : https://github.com/Guanghan/darknet/pull/1/commits/32b81c2ac0eefd3ece27f5f31fe06fae51ce2ef0
+
+
+### Prepare file for [darknet_ros](https://github.com/WalkingMachine/darknet_ros)
+* copy darknet/backup/model_name.backup -> darknet_ros/darknet_ros/yolo_network_config/weights/model_name.weights
+* copy darknet/cfg/yolo-name.cfg -> darknet_ros/darknet_ros/yolo_network_config/cfg/yolo-name.cfg
+* create a file with this configuration in darknet_ros/darknet_ros/config/yolo-name.yaml: 
+yolo_model:
+
+  config_file:  
+    name: yolo-name.cfg  
+  weight_file:  
+    name: model_name.weights  
+  threshold:  
+    value: 0.5  
+  detection_classes:  
+    names:  
+      - class_name_1  
+      - class_name_2  
+      - class_name_3  
+      - class_name_4  
+* Change launch file line 13 and 14 with appropriate file name
