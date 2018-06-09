@@ -1,8 +1,8 @@
 | object          | id | classify |
 |-----------------|----|----------|
 | shampoo         | 6  |          |
-| tooth paste     | 7  |          |
-| sponge          | 8  |          |
+| tooth paste     | 7  |  done    |
+| sponge          | 8  |  done    |
 | soap            | 9  |          |
 | coffee          | 1  |  done    |
 | mcdonald        | 3  | done     |
