@@ -29,7 +29,7 @@
 * Test GPSRCmdGen and wm_nlu (Annie-Ahn)
 
 #### 6. RIPS test
-- [ ] test
+
 #### 7. GPSR test
 
 #### 8. SPR test
