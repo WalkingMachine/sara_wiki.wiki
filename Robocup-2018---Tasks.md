@@ -1,12 +1,29 @@
 ### 1. Mapping and clean-up (Phil) 15 min
 * Follow this [tutorial](https://github.com/WalkingMachine/sara_wiki/wiki/Mapping-Arena)
+* Upload to main server (ordi Jeff)
 
-### 2. Objects in wonderland ( 
+### 2. Objects in wonderland (Jeffrey)
+* From objects list, add category and objects
 * No tutorial for the moment
 
-### Modifiy GPSRCmdGen
+### 3. Set wonderland objects position (Louis)
+* Launch set_position script
+* No tutorial for the moment
 
+### 4. Learning objects
+* One video (480x640) (Red)
+* One video (720p) (Lucas)
+* Script video to images
+* Upload images to main server (ordi Jeff)
+* Classification (Tout le monde)
+* Fichiers config (Jeff)
+* Learning (Jeff) (ordi Jeff)
+* Transfert model sur SARA
+* Test model (Phil)
+
+### 5. Test NLU
 * Modify objects and location file. See [this](https://github.com/RoboCupAtHome/GermanOpen2018/tree/master/GPSRCmdGen) for example
+* Test GPSRCmdGen and wm_nlu (Annie-Ahn)
 
 ### Train objects
 * Follow this [tutorial](https://github.com/WalkingMachine/sara_wiki/wiki/Create-a-custom-dataset-(YOLO))
