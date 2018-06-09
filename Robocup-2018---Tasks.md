@@ -13,6 +13,7 @@
 * No tutorial for the moment
 
 #### 4. Learning objects
+* Follow this [tutorial](https://github.com/WalkingMachine/sara_wiki/wiki/Create-a-custom-dataset-(YOLO))
 * One video (480x640) (Red)
 * One video (720p) (Lucas)
 * Script video to images
@@ -26,6 +27,3 @@
 #### 5. Test NLU
 * Modify objects and location file. See [this](https://github.com/RoboCupAtHome/GermanOpen2018/tree/master/GPSRCmdGen) for example
 * Test GPSRCmdGen and wm_nlu (Annie-Ahn)
-
-### Train objects
-* Follow this [tutorial](https://github.com/WalkingMachine/sara_wiki/wiki/Create-a-custom-dataset-(YOLO))
