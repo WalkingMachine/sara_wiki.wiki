@@ -16,8 +16,7 @@
 | pear            | 14 |          |
 | milk            | 15 |          |
 | apple           | 16 |          |
-| pepper          | 17 |          |
-| kiwi            | 18 |          |
-| lemon           | 19 |          |
-| kinder surprise | 20 |          |
+| kiwi            | 17 |          |
+| lemon           | 18 |          |
+| kinder surprise | 19 |          |
 | maxwell         | 0  | done     |
