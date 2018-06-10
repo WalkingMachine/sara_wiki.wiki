@@ -14,8 +14,8 @@
 | mountain dew    | 12 | done     |
 | coke            | 13 | done     |
 | pear            | 14 | done     |
-| milk            | 15 |          |
-| apple           | 16 |          |
+| milk            | 15 | done     |
+| apple           | 16 | done     |
 | lemon           | 17 |          |
 | kinder surprise | 18 |          |
 | maxwell         | 0  | done     |
