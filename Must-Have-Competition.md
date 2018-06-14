@@ -1,6 +1,6 @@
 # List des logiciels et applications à installer pour la compétition:
 
-## `ROS` et dependances
+## ROS et dependances
 
 Utilisez le [Script de déploiement](https://github.com/lucasmaurice/settings/blob/master/deploy-ros.sh) à cloner et exécuter.
 
@@ -12,16 +12,16 @@ wget https://raw.githubusercontent.com/lucasmaurice/settings/master/deploy-ros.s
 rm deploy-ros.sh
 ```
 
-## `Flexbe`
+## Flexbe
 
 > Le dépôt est maintenant .
 
 Pour pouvoir éditer et tester les states machines.
 
-Le dépôt sera déjà cloné. Il faut juste suivre les explications données dans [le `README.md` de Sara Behaviors](https://github.com/WalkingMachine/sara_behaviors/blob/master/README.md) (Surtout la partie **FLEXBE**)
+Le dépôt sera déjà cloné. Il faut juste suivre les explications données dans [le README.md de Sara Behaviors](https://github.com/WalkingMachine/sara_behaviors/blob/master/README.md) (Surtout la partie **FLEXBE**)
 
-## `BBoxLabelTool` et `ffmpeg`
+## BBoxLabelTool et ffmpeg
 
-> Les dépendances et dépôt sont maintenant installées par le script. Il faut juste préparer le data-set en suivant le [tutoriel](https://github.com/WalkingMachine/sara_wiki/wiki/Create-a-custom-dataset-(YOLO) du [wiki](https://github.com/WalkingMachine/sara_wiki/wiki/), partie [steps](https://github.com/WalkingMachine/sara_wiki/wiki/Create-a-custom-dataset-(YOLO)#steps).
+> Les dépendances et dépôt sont maintenant installées par le script. Il faut juste préparer le data-set en suivant le [tutoriel](https://github.com/WalkingMachine/sara_wiki/wiki/Create-a-custom-dataset-(YOLO)) du [wiki](https://github.com/WalkingMachine/sara_wiki/wiki/), partie [steps](https://github.com/WalkingMachine/sara_wiki/wiki/Create-a-custom-dataset-(YOLO)#steps).
 
 Affin de préparer le data-set d'images pour le training de YOLO. 
