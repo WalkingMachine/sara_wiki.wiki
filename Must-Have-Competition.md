@@ -8,6 +8,7 @@ Il va cloner les packages principaux de S.A.R.A. ([sara_msgs](https://github.com
 
 ```
 wget https://raw.githubusercontent.com/lucasmaurice/settings/master/deploy-ros.sh 
+chmod +x deploy-ros.sh
 ./deploy-ros.sh
 rm deploy-ros.sh
 ```
