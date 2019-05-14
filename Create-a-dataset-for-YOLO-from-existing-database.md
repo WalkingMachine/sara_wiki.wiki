@@ -18,7 +18,8 @@
 2.1. ```cd ~/Github/OIDv4_ToolKits ```      
 2.2.  ```python3 main.py downloader --classes CLASSE1 CLASSE2 --type_csv all```
 #### Convert DATAS to .txt (darknet format)
-2.3. ```cp ~/Github/OIDv4_ToolKit/CSVheadstoTXT.py ~/Github/OIDv4_ToolKit/OID/Dataset/train/CLASSE_NAME```     
+2.3. ```cp ~/Github/OIDv4_ToolKit/CSVheadstoTXT.py ~/Github/OIDv4_ToolKit/OID/Dataset/train/CLASSE_NAME```
+2.3.1 ```mkdir ~/Github/OIDv4_ToolKit/OID/Dataset/train/yolotxt/CLASS_NAME          
 2.4. ```cd ~/Github/OIDv4_ToolKit/OID/Dataset/train/CLASS_NAME/ ```     
 2.5. ```python3 CSVheadtoTXT.py CLASS_NAME CLASS_ID CLASS_NUMBER```         
 2.5.1. ```Example : python3 CSVheadtoTXT.py Cupboard /m/0642b4 2 ```     
