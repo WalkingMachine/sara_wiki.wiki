@@ -13,6 +13,9 @@
 
 ## What to do ?
 1. Clone both repository
-2. On server :     
+2. On server :   
+#### Get DATAS  
 2.1. ```cd ~/Github/OIDv4_ToolKits ```      
 2.2.  ```python3 main.py downloader --classes CLASSE1 CLASSE2 --type_csv all```
+#### Convert DATAS to .txt (darknet format)
+2.3. ```
