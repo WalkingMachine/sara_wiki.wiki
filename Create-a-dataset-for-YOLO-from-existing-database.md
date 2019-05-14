@@ -18,5 +18,5 @@
 2.1. ```cd ~/Github/OIDv4_ToolKits ```      
 2.2.  ```python3 main.py downloader --classes CLASSE1 CLASSE2 --type_csv all```
 #### Convert DATAS to .txt (darknet format)
-2.3. ```cp ~/Github/OIDv4_ToolKit/CSVheadstoTXT.py ~/Github/OIDv4_ToolKit/OID/Dataset/train/```
-2.4. 
+2.3. ```cp ~/Github/OIDv4_ToolKit/CSVheadstoTXT.py ~/Github/OIDv4_ToolKit/OID/Dataset/train/```     
+2.4.     
