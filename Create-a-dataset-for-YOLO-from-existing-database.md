@@ -21,4 +21,6 @@
 2.3. ```cp ~/Github/OIDv4_ToolKit/CSVheadstoTXT.py ~/Github/OIDv4_ToolKit/OID/Dataset/train/CLASSE_NAME```     
 2.4. ```cd ~/Github/OIDv4_ToolKit/OID/Dataset/train/CLASS_NAME/ ```     
 2.5. ```python3 CSVheadtoTXT.py CLASS_NAME CLASS_ID CLASS_NUMBER```         
-2.5.1. ```Example : python3 CSVheadtoTXT.py Cupboard /m/0642b4 2 ```           
+2.5.1. ```Example : python3 CSVheadtoTXT.py Cupboard /m/0642b4 2 ```     
+#### Transfer to DARKNET
+2.6 Copy .jpg and .txt to a new folder with name class           
