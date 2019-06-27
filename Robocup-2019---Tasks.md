@@ -16,3 +16,7 @@
 * Achat Dataset d'objets (Alex, Olivier, Nick)
 * Learning objets (Jeff)
 * Setup Wonderland (Quentin)
+
+***
+## Notes
+### SSH jeffrey@66.131.157.222
