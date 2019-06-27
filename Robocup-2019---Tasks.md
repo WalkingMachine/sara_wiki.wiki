@@ -3,6 +3,7 @@
 * Vérifications électriques robot (APA)
     * Sorties DC-DC
     * Vérification Fuses
+    * Vérification connecteurs, fils lousses
 * Tests Robot (Raph, Véro, Huynh-Anh)    
     * Bras
     * Tête
