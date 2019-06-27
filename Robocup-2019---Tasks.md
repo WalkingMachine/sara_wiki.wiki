@@ -19,4 +19,4 @@
 
 ***
 ## Notes
-### SSH jeffrey@66.131.157.222
+* ssh jeffrey@66.131.157.222
