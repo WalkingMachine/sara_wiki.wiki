@@ -1,6 +1,6 @@
 * Réception robot
 * Charger batteries
-* Vérification électrique robot (APA)
+* Vérifications électriques robot (APA)
 * Tests Robot (Raph, Véro, Huynh-Anh)    
     * Bras
     * Tête
