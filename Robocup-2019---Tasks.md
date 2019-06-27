@@ -7,8 +7,8 @@
 * Learning objets (Jeff)
 * Setup Wonderland (Quentin)
 * Tests Robot (Raph, Véro, Huynh-Anh)    
-**Bras
-    ** Tête
+    * Bras
+    * Tête
     ** Caméra
 ** Lidar
 ** Navigation
