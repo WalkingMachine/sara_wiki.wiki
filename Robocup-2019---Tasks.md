@@ -6,8 +6,8 @@
 * Achat Dataset d'objets (Alex, Olivier, Nick)
 * Learning objets (Jeff)
 * Setup Wonderland (Quentin)
-* Tests Robot (Raph, Véro, Huynh-Anh)
-    ** Bras
+* Tests Robot (Raph, Véro, Huynh-Anh)    
+** Bras
 ** Tête
 ** Caméra
 ** Lidar
