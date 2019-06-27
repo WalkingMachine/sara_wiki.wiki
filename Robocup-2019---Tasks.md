@@ -1,6 +1,8 @@
 * Réception robot
 * Charger batteries
 * Vérifications électriques robot (APA)
+    * Sorties DC-DC
+    * Vérification Fuses
 * Tests Robot (Raph, Véro, Huynh-Anh)    
     * Bras
     * Tête
