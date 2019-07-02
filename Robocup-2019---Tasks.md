@@ -43,11 +43,11 @@
 * Candies
     * Biscuit       [B]
     * Frosty fruits [B]
-    * Snakes        [B]
+    * Snakes        [B](I)
 * Cleaning Stuff
     * Cloth
     * Dishwasher tab
-    * Sponge
+    * Sponge (I)
     * Trash bags
 * Drinks
     * Beer [B]
@@ -58,17 +58,17 @@
     * Tea bag (I)
     * Water [B]
 * Food
-    * Carrot [B]
+    * Carrot [B] (I)
     * Cereals [B]
     * Noodles [B]
     * Onion [B]
-    * Vegemite [B]
+    * Vegemite [B](I)
 * Fruits 
     * Apple [B]
     * Kiwi [B]
-    * Lemon [B]
+    * Lemon [B](I)
     * Orange [B]
-    * Pear [B]
+    * Pear [B](I)
 * Snacks 
     * Cheetos [B]
     * Doritos [B]
