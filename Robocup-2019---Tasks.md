@@ -42,7 +42,7 @@
 ## objets
 * Candies
     * Biscuit       [B]
-    * Frosty fruits [B]
+    * Frosty fruits [B](I)
     * Snakes        [B](I)
 * Cleaning Stuff
     * Cloth
