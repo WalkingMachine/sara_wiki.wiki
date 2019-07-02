@@ -35,4 +35,6 @@
 * darknet/cfg/robocup2019.data
 * darknet/data/robocup2019.names
 * darknet/train_robocup2019.txt
+    * data/NAME/filename.JPEG
 * darknet/test_robocup2019.txt
+    * data/NAME/filename.JPEG
