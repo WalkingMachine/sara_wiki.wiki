@@ -21,3 +21,18 @@
 ***
 ## Notes
 * ssh jeffrey@66.131.157.222
+
+## wm_dataset_preparation
+* roslaunch openni2_launch openni2.launch
+* rosrun topic_tools throttle messages /camera/rgb/image_raw 2.0 /camera/rgb/image_raw/slow
+* rosrun wm_dataset_preparation extract_object.py
+* rqt
+
+## darknet
+* darknet/cfg/yolo-robocup2019.cfg
+    * filter = (COUNT+5)*5
+    * classes = COUNT
+* darknet/cfg/robocup2019.data
+* darknet/data/robocup2019.names
+* darknet/train_robocup2019.txt
+* darknet/test_robocup2019.txt
