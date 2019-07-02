@@ -55,7 +55,7 @@
     * Coke 
     * Juice [B]
     * Lemonade
-    * Tea bag
+    * Tea bag (I)
     * Water [B]
 * Food
     * Carrot [B]
