@@ -44,3 +44,34 @@
     * Biscuit       [B]
     * Frosty fruits [B]
     * Snakes        [B]
+* Cleaning Stuff
+    * Cloth
+    * Dishwasher tab
+    * Sponge
+    * Trash bags
+* Drinks
+    * Beer [B]
+    * Chocolate Milk
+    * Coke 
+    * Juice [B]
+    * Lemonade
+    * Tea bag
+    * Water [B]
+* Food
+    * Carrot [B]
+    * Cereals [B]
+    * Noodles [B]
+    * Onion [B]
+    * Vegemite [B]
+* Fruits 
+    * Apple [B]
+    * Kiwi [B]
+    * Lemon [B]
+    * Orange [B]
+    * Pear [B]
+* Snacks 
+    * Cheetos [B]
+    * Doritos [B]
+    * Shapes chicken
+    * Shapes pizza
+    * Twisties [B]
