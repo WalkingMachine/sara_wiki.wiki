@@ -40,6 +40,10 @@
     * data/NAME/filename.JPEG
 ***
 ## objets
+* Tableware
+    * Bowl (I)
+    * Spoon
+    * Fork
 * Candies
     * Biscuit       [B]
     * Frosty fruits [B](I)
