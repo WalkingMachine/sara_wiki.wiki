@@ -38,3 +38,9 @@
     * data/NAME/filename.JPEG
 * darknet/test_robocup2019.txt
     * data/NAME/filename.JPEG
+***
+## objets
+* Candies
+    * Biscuit       [B]
+    * Frosty fruits [B]
+    * Snakes        [B]
