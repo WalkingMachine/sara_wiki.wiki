@@ -55,8 +55,8 @@
     * Trash bags
 * Drinks
     * Beer [B]
-    * Chocolate Milk
-    * Coke 
+    * Chocolate Milk (I)
+    * Coke (I)
     * Juice [B]
     * Lemonade
     * Tea bag (I)
