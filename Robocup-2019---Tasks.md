@@ -57,8 +57,8 @@
     * Beer [B]
     * Chocolate Milk (I)
     * Coke (I)
-    * Juice [B]
-    * Lemonade
+    * Juice [B] (I)
+    * Lemonade (I)
     * Tea bag (I)
     * Water [B]
 * Food
