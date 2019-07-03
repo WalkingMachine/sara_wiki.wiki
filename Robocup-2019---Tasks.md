@@ -42,42 +42,42 @@
 ## objets
 
 * Candies
-    * 1.Biscuit       [B] (I)
-    * 2.Frosty fruits [B] (I)
-    * 3.Snakes        [B] (I)
+    * 0.Biscuit       [B] (I)
+    * 1.Frosty fruits [B] (I)
+    * 2.Snakes        [B] (I)
 * Cleaning Stuff
-    * 4.Cloth (I)
-    * 5.Dishwasher tab (I)
-    * 6.Sponge (I)
-    * 7.Trash bags (I)
+    * 3.Cloth (I)
+    * 4.Dishwasher tab (I)
+    * 5.Sponge (I)
+    * 6.Trash bags (I)
 * Drinks
-    * 8.Beer [B]
-    * 9.Chocolate Milk (I)
-    * 10.Coke (I)
-    * 11.Juice [B] (I)
-    * 12.Lemonade (I)
-    * 13.Tea bag (I)
-    * 14.Water [B]
+    * 7.Beer [B]
+    * 8.Chocolate Milk (I)
+    * 9.Coke (I)
+    * 10.Juice [B] (I)
+    * 11.Lemonade (I)
+    * 12.Tea bag (I)
+    * 13.Water [B]
 * Food
-    * 15.Carrot [B] (I)
-    * 16.Cereals [B] (I)
-    * 17.Noodles [B] (I)
-    * 18.Onion [B] (I)
-    * 19.Vegemite [B] (I)
+    * 14.Carrot [B] (I)
+    * 15.Cereals [B] (I)
+    * 16.Noodles [B] (I)
+    * 17.Onion [B] (I)
+    * 18.Vegemite [B] (I)
 * Fruits 
-    * 20.Apple [B] (I)
-    * 21.Kiwi [B] (I)
-    * 22.Lemon [B] (I)
-    * 23.Orange [B] (I)
-    * 24.Pear [B] (I)
+    * 19.Apple [B] (I)
+    * 20.Kiwi [B] (I)
+    * 21.Lemon [B] (I)
+    * 22.Orange [B] (I)
+    * 23.Pear [B] (I)
 * Snacks 
-    * 25.Cheetos [B] (I)
-    * 26.Doritos [B] (I)
-    * 27.Shapes chicken (I)
-    * 28.Shapes pizza (I)
-    * 29.Twisties [B] (I)
+    * 24.Cheetos [B] (I)
+    * 25.Doritos [B] (I)
+    * 26.Shapes chicken (I)
+    * 27.Shapes pizza (I)
+    * 28.Twisties [B] (I)
 * Tableware
-    * 30.Bowl (I)
-    * 31.Shot glass (I)
-    * Spoon
-    * Fork
+    * 29.Bowl (I)
+    * 30.Shot glass (I)
+    * 31.Spoon
+    * 32.Fork
