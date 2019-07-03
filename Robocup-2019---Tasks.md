@@ -40,42 +40,44 @@
     * data/NAME/filename.JPEG
 ***
 ## objets
+
+* Candies
+    * 1.Biscuit       [B] (I)
+    * 2.Frosty fruits [B] (I)
+    * 3.Snakes        [B] (I)
+* Cleaning Stuff
+    * 4.Cloth (I)
+    * 5.Dishwasher tab (I)
+    * 6.Sponge (I)
+    * 7.Trash bags (I)
+* Drinks
+    * 8.Beer [B]
+    * 9.Chocolate Milk (I)
+    * 10.Coke (I)
+    * 11.Juice [B] (I)
+    * 12.Lemonade (I)
+    * 13.Tea bag (I)
+    * 14.Water [B]
+* Food
+    * 15.Carrot [B] (I)
+    * 16.Cereals [B] (I)
+    * 17.Noodles [B] (I)
+    * 18.Onion [B] (I)
+    * 19.Vegemite [B] (I)
+* Fruits 
+    * 20.Apple [B] (I)
+    * 21.Kiwi [B] (I)
+    * 22.Lemon [B] (I)
+    * 23.Orange [B] (I)
+    * 24.Pear [B] (I)
+* Snacks 
+    * 25.Cheetos [B] (I)
+    * 26.Doritos [B] (I)
+    * 27.Shapes chicken (I)
+    * 28.Shapes pizza (I)
+    * 29.Twisties [B] (I)
 * Tableware
-    * Bowl (I)
+    * 30.Bowl (I)
+    * 31.Shot glass (I)
     * Spoon
     * Fork
-* Candies
-    * Biscuit       [B]
-    * Frosty fruits [B](I)
-    * Snakes        [B](I)
-* Cleaning Stuff
-    * Cloth
-    * Dishwasher tab
-    * Sponge (I)
-    * Trash bags
-* Drinks
-    * Beer [B]
-    * Chocolate Milk (I)
-    * Coke (I)
-    * Juice [B] (I)
-    * Lemonade (I)
-    * Tea bag (I)
-    * Water [B]
-* Food
-    * Carrot [B] (I)
-    * Cereals [B]
-    * Noodles [B]
-    * Onion [B]
-    * Vegemite [B](I)
-* Fruits 
-    * Apple [B]
-    * Kiwi [B]
-    * Lemon [B](I)
-    * Orange [B]
-    * Pear [B](I)
-* Snacks 
-    * Cheetos [B]
-    * Doritos [B]
-    * Shapes chicken
-    * Shapes pizza
-    * Twisties [B]
